@@ -1,7 +1,12 @@
 #once every project starts
 git init
+#2.every time to add
 git add .
+#3every time you commit
 git commit -m "first commit"
+
 git branch -M main
 git remote add origin https://github.com/Konok98/Demogit.git
 git push -u origin main
+
+#Done according to the video
